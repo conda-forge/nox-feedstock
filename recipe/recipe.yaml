@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.10.20"
+  version: "2026.12.24"
 
 package:
   name: nox
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/nox/nox-${{ version }}.tar.gz
-  sha256: 5da57c009c3dfdd762c068d9079b17966ec967a9eb02cd8ebcf016a946eaf67f
+  sha256: 814d2dd34c989368ceceaf27d08674e341dbbc5bfdc0835a8b782e51692749ef
 
 build:
   number: 0
