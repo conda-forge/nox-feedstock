@@ -29,11 +29,12 @@ requirements:
     - python >=${{ python_min }}
     - argcomplete >=1.9.4,<4.0
     - attrs >=24.1
-    - colorlog >=2.6.1,<7.0.0
+    - colorlog >=6.6,<7.0.0
     - dependency-groups >=1.1
     - humanize >=4
-    - packaging >=22
+    - packaging >=26.1
     - pbs-installer >=2025.1.6
+    - platformdirs >=2
     - tomli >=1.1
     - virtualenv >=20.15
     - importlib_resources
